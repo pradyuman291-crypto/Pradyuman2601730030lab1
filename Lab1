@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pradyuman - My Portfolio</title>
+</head>
+<body>
+    
+    <h2>Pradyuman</h2>
+    
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hello! I am a B.Tech CSE AI &amp; ML student. This is my personal portfolio website.</p>
+
+    <h2 id="about">About Me</h2>
+    <img src="https://imgs.search.brave.com/1zIFfIYC7GtxCrq7KwcsUxzAlhgXjbYQnhrUowYMIfg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZXN0/aGV0aWNwZnBzLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/Ni8xMS9mZjgyNjc5/Zjk1OTc1YjA1ODA5/MjY0NTkyMDNmYzEx/ZC5qcGc" alt="Profile illustration" width="230">
+    <p>I am passionate about learning web development and building creative projects.</p>
+
+    <h2 id="projects">My Projects</h2>
+    <ul>
+        <li><b>Portfolio Website:</b> A personal one-page website to showcase my details.</li>
+        <li><b>ThaliTrack:</b> A simple student project.</li>
+        <li><b>Smart Toothbrush:</b> A project idea based on smart brushing guidance.</li>
+        <li><b>Infrastructure Damage Detector:</b> A project idea for identifying road damage.</li>
+    </ul>
+
+    <h2>Technical Skills</h2>
+    <table border="1">
+        <tr><th>Skill</th><th>Level</th></tr>
+        <tr><td>HTML</td><td>Beginner</td></tr>
+        <tr><td>CSS</td><td>Beginner</td></tr>
+        <tr><td>Python</td><td>Learning</td></tr>
+    </table>
+
+    <h2 id="contact">Contact Me</h2>
+    <form>
+        Name: <input type="text" placeholder="Enter your name"><br><br>
+        Email: <input type="email" placeholder="Enter your email"><br><br>
+        Message: <textarea placeholder="Enter your message"></textarea><br><br>
+        <input type="submit" value="Send">
+    </form>
+    
+</body>
+</html>
